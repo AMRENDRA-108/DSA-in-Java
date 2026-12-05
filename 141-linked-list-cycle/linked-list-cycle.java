@@ -17,7 +17,7 @@ public class Solution {
         while(fast != null && fast.next != null){
             slow = slow.next;
             fast = fast.next.next;
-
+          // Agar ek point pe slow or fast pointer milega to circular hai
             if(slow == fast){
                 return true;
             }
