@@ -13,8 +13,8 @@ class Solution {
         }
         else {
             return "isosceles";
+          }
         }
-        }
-        return "none";
+    return "none";
     }
 }
