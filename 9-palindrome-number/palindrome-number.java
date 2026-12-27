@@ -1,16 +1,13 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        
         int num = x;
         int rev = 0;
-
         while(x > 0){
-            int digit = x % 10;
-            rev = 10 * rev + digit;
-            x /= 10;
+          int digit = x % 10;
+          rev = rev*10 + digit;
+          x /= 10;
         }
 
-        // here if num == rev then num is palindrome and it returns true
-        return num == rev;
+        return rev == num;
     }
 }
