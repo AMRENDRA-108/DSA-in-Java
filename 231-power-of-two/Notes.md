@@ -1,0 +1,1 @@
+<h2>power-of-two Notes</h2><hr>[ Countdown 10m, actual time taken: 33m 30s ]
