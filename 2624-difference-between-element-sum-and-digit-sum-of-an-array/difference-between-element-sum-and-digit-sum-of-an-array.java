@@ -1,21 +1,25 @@
 class Solution {
     public int differenceOfSum(int[] nums) {
+        int elementSum = 0;
+        int digitSum = 0;
+        for(int ele : nums){
+            elementSum += ele;
 
-        int ElementSum = 0;
-        int DigitSum = 0;
-        
-        for(int i = 0; i < nums.length; i++){
-            ElementSum += nums[i];
-        }
-
-        for(int i = 0; i < nums.length; i++){
-            while(nums[i] > 0){
-                int digit = nums[i] % 10;
-                DigitSum += digit;
-                nums[i] /= 10;
+            while(ele > 0){
+                int digit = ele % 10;
+                digitSum += digit;
+                ele /= 10;
             }
         }
 
-        return ElementSum - DigitSum;
+        // for(int ele : nums){
+        //     //int sum = 0;
+        //     while(ele > 0){
+        //         int digit = ele % 10;
+        //         digitSum += digit;
+        //     }
+        // }
+
+        return elementSum - digitSum;
     }
 }
