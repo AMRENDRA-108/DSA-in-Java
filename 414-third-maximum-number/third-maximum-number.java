@@ -25,7 +25,8 @@ class Solution {
         if(Tmax == Long.MIN_VALUE){
             return (int)max;
         }
-
+     
      return (int)Tmax;
+     
     }
 }
